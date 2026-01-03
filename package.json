@@ -1,0 +1,21 @@
+{
+  "name": "chat-app",
+  "version": "1.0.0",
+  "description": "![Demo App](/frontend/public/screenshot-for-readme.png)",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "daisyui": "^5.0.43"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "mongodb": "^6.17.0",
+    "zustand": "^5.0.5"
+  }
+}
